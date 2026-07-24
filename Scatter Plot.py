@@ -38,21 +38,47 @@
 # plt.ylabel("Sepal Width")
 # plt.show()
 
+# import pandas as pd
+# import matplotlib.pyplot as plt
+
+# # Read CSV
+# iris = pd.read_csv("iris.csv", header=None)
+
+# # Plot all four numeric columns
+# plt.plot(iris[0], label="Sepal Length")
+# plt.plot(iris[1], label="Sepal Width")
+# plt.plot(iris[2], label="Petal Length")
+# plt.plot(iris[3], label="Petal Width")
+
+# # Title and legend
+# plt.title("Iris Dataset")
+# plt.legend()
+
+# plt.show()
+
+
+
+# import pandas as pd
+
+# wine_reviews = pd.read_csv("winemag-data-130k-v2.csv")
+
+# print(wine_reviews.head())
+
+
 import pandas as pd
 import matplotlib.pyplot as plt
 
-# Read CSV
-iris = pd.read_csv("iris.csv", header=None)
+# Read CSV file
+wine_reviews = pd.read_csv("winemag-data-130k-v2.csv")
 
-# Plot all four numeric columns
-plt.plot(iris[0], label="Sepal Length")
-plt.plot(iris[1], label="Sepal Width")
-plt.plot(iris[2], label="Petal Length")
-plt.plot(iris[3], label="Petal Width")
+# Create histogram
+plt.hist(wine_reviews["points"])
 
-# Title and legend
-plt.title("Iris Dataset")
-plt.legend()
+# Title and labels
+plt.title("Wine Review Scores")
+plt.xlabel("Points")
+plt.ylabel("Frequency")
 
+# Show graph
 plt.show()
 
