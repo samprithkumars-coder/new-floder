@@ -1,4 +1,4 @@
-import numpy as np
+import matrix_operations as np
 
 a = [1, 2, 3, 4]
 
